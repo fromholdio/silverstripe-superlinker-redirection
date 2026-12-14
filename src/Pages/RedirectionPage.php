@@ -110,6 +110,7 @@ class RedirectionPage extends Page
         {
             $fields->removeByName('Content', true);
             $fields->removeByName('Metadata');
+            $fields->removeByName('RedirectionSuperLinkID');
 
             $tabPath = static::config()->get('redirection_cms_tab_path');
             if (empty($tabPath)) return $fields;
